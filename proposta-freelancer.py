@@ -1,14 +1,15 @@
-"""
-Monte um programa que gere a proposta de 
-um serviço freelancer usando apenas dados 
-fixos escritos em variáveis no próprio código: 
-nome do cliente, serviço, valor da hora, horas 
-previstas e percentual de desconto. Calcule com 
-operadores aritméticos o subtotal (valor da hora 
-vezes as horas), o valor do desconto, o total final 
-e o sinal de 50% para iniciar o trabalho. Exiba a 
-proposta completa com print, mostrando cliente, 
-serviço e todos os valores calculados. 
-Nenhum dado é digitado por quem executa o programa.
-"""
+nome_cliente = "João da Silva"
+servico = "concertar a impressora"
+valor_hora = 50.0
+hora_prevista = 5
+percentural_desconto = 0.1
 
+subtotal = valor_hora * hora_prevista
+total_final = subtotal - (subtotal * percentural_desconto)
+valor_entrada = total_final - (total_final * 0.5)
+
+print('cliente:', nome_cliente)
+print('Serviço:', servico)
+print('Valor do Serviço:', subtotal)
+print('Valor com Desconto:', total_final)
+print('Valor de Entrada:', valor_entrada)
